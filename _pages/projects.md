@@ -83,6 +83,12 @@ author_profile: true
   </div>
   <div id="internal" class="grant-grid">
     <article class="grant-card grant-card--internal">
+      <div class="grant-card__top"><span class="grant-year">2026</span></div>
+      <h4>Purdue University · IMPACT on Critical Thinking</h4>
+      <p class="grant-title">Embedding critical thinking into the GeoAI Applications course for the planned AI certificate</p>
+      <dl><div><dt>Term</dt><dd>Fall 2026</dd></div><div><dt>Award</dt><dd>$4,000</dd></div></dl>
+    </article>
+    <article class="grant-card grant-card--internal">
       <div class="grant-card__top"><span class="grant-badge">PI</span><span class="grant-year">2024</span></div>
       <h4>Office of Research · Elevate Research Review Fund</h4>
       <p class="grant-title">Advancing Remote Sensing through Landsat: A Comprehensive Review of Historical Contributions and Future Applications</p>
@@ -91,7 +97,7 @@ author_profile: true
     <article class="grant-card grant-card--internal">
       <div class="grant-card__top"><span class="grant-badge">PI</span><span class="grant-year">2024</span></div>
       <h4>Purdue University Online · CoPILOT</h4>
-      <p class="grant-title">Cohort Program for Innovation and Leadership in Online Teaching</p>
+      <p class="grant-title">Cohort Program for Innovation and Leadership in Online Teaching, supporting the Natural Language Processing (NLP) course for Purdue’s Master of Science in Artificial Intelligence (MSAI) program</p>
       <dl><div><dt>Role</dt><dd>PI: Shao</dd></div><div><dt>Award</dt><dd>$5,000</dd></div></dl>
     </article>
     <article class="grant-card grant-card--internal">

@@ -6,9 +6,6 @@ main:
   - title: "Talks"
     url: /talks/    
 
-  - title: "Teaching"
-    url: /teaching/    
-    
  # - title: "Portfolio"
  #   url: /portfolio/
         
@@ -20,6 +17,12 @@ main:
     
   - title: "Projects"
     url: /project/
+
+  - title: "ORBITS Lab"
+    url: /orbits-lab/
+
+  - title: "Teaching"
+    url: /teaching/
     
  # - title: "Guide"
  #   url: /markdown/

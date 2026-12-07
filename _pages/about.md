@@ -8,7 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I'm an associate professor and data science specialist at Purdue Libraries and School of Information Studies. My research interests include data science education and information science using machine learning, natural language processing (NLP), and computer vision. I'm also a remote sensing scientist using optical imagery and lidar to understand land ecosystems and a changing climate.
+I’m an associate professor and data science specialist at Purdue Libraries and School of Information Studies. My research spans data science education, information science, and remote sensing. I use machine learning, natural language processing, and computer vision to study how people work with data and information. In my remote sensing research, I use optical imagery and lidar to study land ecosystems and how they respond to a changing climate.
 
-Please check out my [data science libguide](https://guides.lib.purdue.edu/DataScience) for open education resources to learn data science, machine learning, text analysis, and python programming. Also, check out free workshops on data science and machine learning conducted by [D-VELoP lab](https://guides.lib.purdue.edu/d-velop) at Purdue Libraries and School of Information Studies, and we keep posting new topics every fall and spring semesters. Contact [me](mailto:gshao@purdue.edu?subject=[GitHub]%20Data%20Science%20Learning%20Or%20Workshop) for more information.
+I lead [ORBITS Lab]({{ '/orbits-lab/' | relative_url }}) (Open Research for Bridging Intelligence, Theory, and Semantics), where we build AI, data, and knowledge systems for research in science and libraries.
+
+I share open learning resources on data science, machine learning, text analysis, and Python in the [Purdue Data Science LibGuide](https://guides.lib.purdue.edu/DataScience). The [D-VELoP Lab](https://guides.lib.purdue.edu/d-velop) at Purdue Libraries offers free workshops on data science and machine learning, with new topics each fall and spring. [Email me](mailto:gshao@purdue.edu) with questions about the resources or workshops.
 
