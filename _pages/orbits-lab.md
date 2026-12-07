@@ -13,6 +13,12 @@ We build AI, data, and knowledge systems for research in science and libraries.
 
 ## Research projects
 
+### ORBITS AgentLab
+
+ORBITS AgentLab is a research and training platform for building and evaluating AI agents. Its no-code and low-code workflows support hands-on experimentation with agent design and evaluation.
+
+[Explore ORBITS AgentLab](https://orbits-agentlab-demo.cis262595.projects.jetstream-cloud.org/explore)
+
 ### TACTIC in Lib
 
 **Transforming AI Consumers to Innovative AI Creators in Libraries** helps academic librarians build and evaluate AI tools through hands-on training, with both code-based and no-code approaches. The project is supported by the IMLS Laura Bush 21st Century Librarian Program (2025–2027).
