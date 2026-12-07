@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I’m an associate professor and data science specialist at Purdue Libraries and School of Information Studies. My research spans data science education, information science, and remote sensing. I use machine learning, natural language processing, and computer vision to study how people work with data and information. In my remote sensing research, I use optical imagery and lidar to study land ecosystems and how they respond to a changing climate.
+I’m an associate professor and data science specialist at Purdue Libraries and School of Information Studies. My research spans data science education, information science, and remote sensing. In information science, I study how AI can help libraries enrich metadata and make their collections easier to discover. I also build AI agents and design hands-on training that helps librarians develop and evaluate their own agent workflows. In my remote sensing research, I use optical imagery, lidar, and machine learning to study land ecosystems and how they respond to a changing climate.
 
 I lead [ORBITS Lab]({{ '/orbits-lab/' | relative_url }}) (Open Research for Bridging Intelligence, Theory, and Semantics), where we build AI, data, and knowledge systems for research in science and libraries.
 
